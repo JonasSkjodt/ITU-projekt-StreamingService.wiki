@@ -1,5 +1,10 @@
 Welcome to the ITU-projekt-StreamingService wiki!
 
+## Overview
+* Presentation
+* Domain
+* Data
+
 ## Class names
 
 ### Presentation
@@ -8,7 +13,6 @@ Welcome to the ITU-projekt-StreamingService wiki!
 
 ### Domain
 * Stream
-       - Interface
 * Søgefelt
 * Filter
 
