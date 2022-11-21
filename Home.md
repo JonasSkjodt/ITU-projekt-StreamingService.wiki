@@ -8,6 +8,8 @@ Welcome to the ITU-projekt-StreamingService wiki!
 
 ### Domain
 * Stream
+       - Interface
 * Søgefelt
+* Filter
 
 ### Data
